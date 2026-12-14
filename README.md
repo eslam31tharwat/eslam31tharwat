@@ -16,6 +16,10 @@ Fresh Telecommunications Engineering graduate (Computer Division), Misr Higher I
 - Cisco Networking Academy — IT Essentials (Course Completion, 2022)
 
 ## Projects
+### 🏢 Two-Branch Company Network
+A complete company network in Cisco Packet Tracer: HQ with 6 VLANs + branch office over serial WAN, OSPF, central DHCP, internal DNS/web, NAT internet access, ACL security rules, and WPA2 guest Wi-Fi — built and tested end to end.
+👉 https://github.com/eslam31tharwat/two-branch-company-network
+
 - **Small Office LAN (Cisco Packet Tracer)** — 3-VLAN office network (HR, Finance, IT) with router-on-a-stick inter-VLAN routing, trunking and a LAN server. Verified with ping tests between all VLANs.
 - **AI-Powered Hazard Detection System** — Graduation project (2026).
 
